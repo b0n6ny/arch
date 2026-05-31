@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+app.db
+rabbitmq-data/
+redis-data/
+.idea/
+.vscode/
